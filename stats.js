@@ -1,7 +1,5 @@
-/* DTFH · anonyme Nutzungsstatistik
-   Hier die Web-App-URL aus Apps Script einfügen (zwischen die Anführungszeichen).
-   Solange das Feld leer ist, wird nichts gesendet. */
-const STATS_URL = '';
+/* DTFH · anonyme Nutzungsstatistik */
+const STATS_URL = 'https://script.google.com/macros/s/AKfycbwdZXGSmH-uKGJV_grKqrCp24snwNdjryxVAXBE5N4K313mNJo3bIPBa4PVdMzoVnD9KQ/exec';
 
 (function () {
   function anonId() {
