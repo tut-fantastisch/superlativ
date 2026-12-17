@@ -1,0 +1,22 @@
+/* DTFH · gemeinsamer Footer und Zurück-Link */
+.mark{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.ft-back{font-family:inherit;font-size:.9rem;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:1px}
+.ft-back:hover{opacity:.75}
+.ft{text-align:left;border-top:1.5px solid var(--ink);background:var(--foot-bg,#efe4cc);color:var(--soft);font-size:.9rem;line-height:1.5;padding:.9rem 1.1rem 1rem}
+.ft-in{max-width:780px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1.2rem}
+.ft-copy{margin:0}
+.ft-links{display:flex;align-items:center;gap:.5rem}
+.ft-icon{display:inline-flex;align-items:center;gap:.35rem;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:.25rem .7rem .25rem .5rem;font-size:.9rem;font-weight:600;min-height:36px}
+.ft-icon svg{width:18px;height:18px;flex:none}
+.ft-icon:hover{background:rgba(255,240,215,.35)}
+.ft-icon:focus-visible,.ft-priv summary:focus-visible,.ft-back:focus-visible{outline:3px solid var(--blue,#244379);outline-offset:2px}
+.ft-priv{flex-basis:100%;margin:0}
+.ft-priv summary{cursor:pointer;display:inline-block;font-weight:600;color:var(--ink);list-style:none}
+.ft-priv summary::-webkit-details-marker{display:none}
+.ft-priv summary::before{content:"＋ ";font-weight:400}
+.ft-priv[open] summary::before{content:"－ "}
+.ft-priv-text{max-width:62ch;margin:.5rem 0 0}
+.ft-priv-text p{margin:.35rem 0}
+.mark-home{color:inherit;text-decoration:none}
+.mark-home:hover{text-decoration:underline;text-underline-offset:3px}
+.mark-home:focus-visible{outline:3px solid var(--blue,#244379);outline-offset:2px}
