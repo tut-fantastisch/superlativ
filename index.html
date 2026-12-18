@@ -84,6 +84,9 @@ main{flex:1;width:100%;max-width:940px;margin:0 auto;padding:1rem .8rem 3rem}
 .toggle{display:flex;justify-content:center;margin:0 0 1.4rem}
 .toggle button{font:600 .9rem "Archivo",sans-serif;background:none;border:1.5px solid #d8cbb0;color:#efe4cc;padding:.4rem .8rem;cursor:pointer;border-radius:2px}
 .toggle button[aria-pressed="true"]{background:#efe4cc;color:var(--felt2)}
+.toggle button {
+  -webkit-tap-highlight-color: transparent;
+}
 .ua{display:none}
 body.show-ua .ua{display:block}
 @media(prefers-reduced-motion:reduce){.door{transition:none}}
