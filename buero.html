@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7b5034">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Am liebsten Feierabend – Superlativ im Büro</title>
 <meta name="description" content="Superlativ im Büro und beim Smalltalk: Wann sagt man „am längsten“, wann „das längste Meeting“? Regel, Floskeln und vier Vorgänge zum Durchüben.">
 <meta property="og:type" content="website">
@@ -80,7 +83,7 @@ h2 .no{font-family:"Courier Prime",monospace;font-size:.95rem;color:var(--folder
 
 
 /* Tabs */
-.tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:1.6rem -1.2rem 0;padding:.6rem 1.2rem 0;background:var(--paper);border-bottom:2px solid var(--ink)}
+.tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:1.6rem -1.2rem 0;padding:.6rem 1.2rem 0;background:var(--paper);border-bottom:2px solid var(--ink)}
 @media(min-width:640px){.tabs{margin-left:-2.2rem;margin-right:-2.2rem;padding-left:2.2rem;padding-right:2.2rem}}
 .tabs button{font:inherit;cursor:pointer;width:100%;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:.05rem;padding:.5rem .6rem .45rem;background:var(--manila);border:1.5px solid var(--ink);border-bottom:none;color:var(--ink);text-decoration:none;font-weight:800;font-size:.95rem;min-height:48px;position:relative;top:2px}
 .tabs .tno{font-family:"Courier Prime",monospace;font-size:.9rem;font-weight:700;color:var(--folder)}
@@ -208,11 +211,12 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
              radial-gradient(circle at 8px 8px,var(--manila) 0 6px,#cdb98c 6.5px 7.5px,transparent 8px) 0 calc(67% - 8px)/16px 16px no-repeat}
 .arena::after{content:"";position:absolute;right:28px;top:-20px;width:20px;height:54px;pointer-events:none;filter:drop-shadow(0 2px 2px rgba(40,22,10,.3));
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 70'%3E%3Cpath d='M8 26 V10 a6 6 0 0 1 12 0 V52 a9 9 0 0 1 -18 0 V18' fill='none' stroke='%23b9b1a2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+@media(max-width:520px){.memo .pclip{left:calc(50% - 34px);top:-24px;width:24px}}
 </style>
 <link rel="stylesheet" href="dtfh.css">
 </head>
 <body data-tool="buero">
-<div class="mark"><a class="mark-home" href="index.html">🫰 DTFH</a><a class="ft-back" href="index.html">← Thema wählen</a></div>
+<div class="mark"><a class="mark-home" href="index.html" aria-label="DTFH – zur Startseite"><img src="favicon.svg" alt="" width="24" height="24">DTFH</a><a class="ft-back" href="index.html">← Thema wählen</a></div>
 <main>
 
 <header class="memo">
@@ -233,7 +237,7 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
   <div class="line"><b>Petra:</b><span>Trotzdem. Die neue Maschine ist <span class="art">die beste</span> Anschaffung des Jahres.</span></div>
   <div class="line"><b>Jonas:</b><span><span class="am">Am liebsten</span> würde ich hier bis zur Mittagspause bleiben.</span></div>
   <p class="after">Drei Superlative in dreißig Sekunden. Zweimal mit <span class="am">am</span>, einmal mit Artikel. Warum?</p>
-  <div class="ua">В чому ж різниця між <i>am längsten</i> і <i>das längste</i>? А що їх поєднує? Обидва — найвищий ступінь, обидва мають <b>-st-</b>. Різниця лише в тому, до чого слово «чіпляється».</div>
+  <div class="ua" lang="uk">В чому ж різниця між <i>am längsten</i> і <i>das längste</i>? А що їх поєднує? Обидва — найвищий ступінь, обидва мають <b>-st-</b>. Різниця лише в тому, до чого слово «чіпляється».</div>
 </section>
 
 <nav class="tabs" role="tablist" aria-label="Kapitel"><button type="button" role="tab" data-tab="regel"><span class="tno">01</span>Regel</button><button type="button" role="tab" data-tab="floskeln"><span class="tno">02</span>Floskeln</button><button type="button" role="tab" data-tab="formen"><span class="tno">03</span>Formen</button><button type="button" role="tab" data-tab="ueben"><span class="tno">04</span>Üben</button></nav>
@@ -249,7 +253,7 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
     <div>Wir nehmen <span class="art">den nächsten</span> freien Termin.</div>
     <div>Ich gehe mit <span class="art">meiner nettesten</span> Kollegin essen.</div>
   </div>
-  <div class="ua">Перед іменником → артикль + -ste / -sten. Як в українській: <i>найдовша нарада</i> — прикметник узгоджується з іменником. Замість артикля може стояти присвійний займенник: <i>meine beste Kollegin</i>.</div>
+  <div class="ua" lang="uk">Перед іменником → артикль + -ste / -sten. Як в українській: <i>найдовша нарада</i> — прикметник узгоджується з іменником. Замість артикля може стояти присвійний займенник: <i>meine beste Kollegin</i>.</div>
 </div>
 
 <div class="case">
@@ -260,7 +264,7 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
     <div>Freitags arbeite ich <span class="am">am liebsten</span> im Homeoffice.</div>
     <div>Wer hat sich über das Update <span class="am">am meisten</span> aufgeregt?</div>
   </div>
-  <div class="ua">Біля дієслова → am + -sten. Як український прислівник: <i>говорить найдовше</i>. Тут ніколи не буває der/die/das.</div>
+  <div class="ua" lang="uk">Біля дієслова → am + -sten. Як український прислівник: <i>говорить найдовше</i>. Тут ніколи не буває der/die/das.</div>
 </div>
 
 <div class="case">
@@ -276,7 +280,7 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
     <div>Um zwölf ist die Kantine <span class="am">am vollsten</span>.</div>
     <div>Montags ist die Schlange hier <span class="am">am längsten</span>.</div>
   </div>
-  <div class="ua">Після sein: якщо порівнюємо кількох людей чи кілька речей — можна обидва варіанти. Якщо це одна й та сама річ у різний час або за різних умов — лише am. <i>О дванадцятій їдальня найповніша</i> → Um zwölf ist die Kantine am vollsten. Тут немає «найповнішої їдальні» серед інших їдалень, тому артикль не підходить.</div>
+  <div class="ua" lang="uk">Після sein: якщо порівнюємо кількох людей чи кілька речей — можна обидва варіанти. Якщо це одна й та сама річ у різний час або за різних умов — лише am. <i>О дванадцятій їдальня найповніша</i> → Um zwölf ist die Kantine am vollsten. Тут немає «найповнішої їдальні» серед інших їдалень, тому артикль не підходить.</div>
 </div>
 
 <div class="path" id="path" aria-live="polite"></div>
@@ -290,27 +294,27 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
 <div class="phr">
   <div class="flip"><button class="flip-in" aria-pressed="false">
     <span class="face front"><span class="what">Ratschlag</span><span class="sit">Eine Kollegin fragt dich, wen sie wegen ihres Urlaubsantrags fragen soll.</span><span class="ask">Wie geht der Satz weiter?</span><span class="start"><span class="am">Am besten</span> …</span><span class="hint">Tippen zum Umdrehen</span></span>
-    <span class="face back"><span class="what">Ratschlag</span><span class="h4"><span class="am">Am besten</span> …</span><span class="exl">Am besten fragst du Petra.</span><span class="exl">Am besten schreibst du ihr kurz.</span><span class="ua">Порада: <i>найкраще запитай Петру</i>. Після <i>am besten</i> одразу дієслово.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
+    <span class="face back"><span class="what">Ratschlag</span><span class="h4"><span class="am">Am besten</span> …</span><span class="exl">Am besten fragst du Petra.</span><span class="exl">Am besten schreibst du ihr kurz.</span><span class="ua" lang="uk">Порада: <i>найкраще запитай Петру</i>. Після <i>am besten</i> одразу дієслово.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
   </button></div>
   <div class="flip"><button class="flip-in" aria-pressed="false">
     <span class="face front"><span class="what">Wunsch</span><span class="sit">Freitag, 15 Uhr. Du hast keine Lust mehr.</span><span class="ask">Wie geht der Satz weiter?</span><span class="start"><span class="am">Am liebsten</span> …</span><span class="hint">Tippen zum Umdrehen</span></span>
-    <span class="face back"><span class="what">Wunsch</span><span class="h4"><span class="am">Am liebsten</span> würde ich …</span><span class="exl">Am liebsten würde ich heute früher gehen.</span><span class="ua">Бажання: <i>найбільше мені хотілося б…</i></span><span class="hint">Tippen zum Zurückdrehen</span></span>
+    <span class="face back"><span class="what">Wunsch</span><span class="h4"><span class="am">Am liebsten</span> würde ich …</span><span class="exl">Am liebsten würde ich heute früher gehen.</span><span class="ua" lang="uk">Бажання: <i>найбільше мені хотілося б…</i></span><span class="hint">Tippen zum Zurückdrehen</span></span>
   </button></div>
   <div class="flip"><button class="flip-in" aria-pressed="false">
     <span class="face front"><span class="what">Meckern</span><span class="sit">Der Drucker streikt heute schon zum dritten Mal.</span><span class="ask">Wie geht der Satz weiter?</span><span class="start"><span class="am">Am meisten</span> …</span><span class="hint">Tippen zum Umdrehen</span></span>
-    <span class="face back"><span class="what">Meckern</span><span class="reg">ugs.</span><span class="h4"><span class="am">Am meisten</span> nervt mich …</span><span class="exl">Am meisten nervt mich der Drucker.</span><span class="ua">Найбільше мене дратує… Типова фраза для невимушеної розмови.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
+    <span class="face back"><span class="what">Meckern</span><span class="reg">ugs.</span><span class="h4"><span class="am">Am meisten</span> nervt mich …</span><span class="exl">Am meisten nervt mich der Drucker.</span><span class="ua" lang="uk">Найбільше мене дратує… Типова фраза для невимушеної розмови.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
   </button></div>
   <div class="flip"><button class="flip-in" aria-pressed="false">
     <span class="face front"><span class="what">Verstärken</span><span class="sit">Die Weihnachtsfeier war richtig, richtig gut.</span><span class="ask">Wie geht der Satz weiter?</span><span class="start">Das war die aller…</span><span class="hint">Tippen zum Umdrehen</span></span>
-    <span class="face back"><span class="what">Verstärken</span><span class="h4">aller-</span><span class="exl">Das war die <span class="art">allerbeste</span> Weihnachtsfeier.</span><span class="exl">Freitags arbeite ich <span class="am">am allerliebsten</span>.</span><span class="ua"><i>aller-</i> підсилює: «найнайкраща». Правило з am / артиклем не змінюється.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
+    <span class="face back"><span class="what">Verstärken</span><span class="h4">aller-</span><span class="exl">Das war die <span class="art">allerbeste</span> Weihnachtsfeier.</span><span class="exl">Freitags arbeite ich <span class="am">am allerliebsten</span>.</span><span class="ua" lang="uk"><i>aller-</i> підсилює: «найнайкраща». Правило з am / артиклем не змінюється.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
   </button></div>
   <div class="flip"><button class="flip-in" aria-pressed="false">
     <span class="face front"><span class="what">Feste Wendung</span><span class="sit">12:58 Uhr. Um eins hast du einen Termin am anderen Ende der Stadt.</span><span class="ask">Wie geht der Satz weiter?</span><span class="start">Es ist höchste …</span><span class="hint">Tippen zum Umdrehen</span></span>
-    <span class="face back"><span class="what">Feste Wendung</span><span class="reg">ugs.</span><span class="h4">höchste Zeit · höchste Eisenbahn</span><span class="exl">Es ist höchste Eisenbahn, ich muss los.</span><span class="exl">Es ist höchste Zeit für die Mittagspause.</span><span class="ua">Сталий вираз: «саме час, треба поспішати». Тут артикля немає — це виняток, його треба просто запам'ятати.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
+    <span class="face back"><span class="what">Feste Wendung</span><span class="reg">ugs.</span><span class="h4">höchste Zeit · höchste Eisenbahn</span><span class="exl">Es ist höchste Eisenbahn, ich muss los.</span><span class="exl">Es ist höchste Zeit für die Mittagspause.</span><span class="ua" lang="uk">Сталий вираз: «саме час, треба поспішати». Тут артикля немає — це виняток, його треба просто запам'ятати.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
   </button></div>
   <div class="flip"><button class="flip-in" aria-pressed="false">
     <span class="face front"><span class="what">Empörung</span><span class="sit">Du kommst in die Kaffeeküche. Die Kanne ist schon wieder leer.</span><span class="ask">Wie geht der Satz weiter?</span><span class="start">Das ist ja wohl …</span><span class="hint">Tippen zum Umdrehen</span></span>
-    <span class="face back"><span class="what">Empörung</span><span class="reg">ugs.</span><span class="h4">Das ist ja wohl das Letzte!</span><span class="exl">Schon wieder kein Kaffee da? Das ist ja wohl das Letzte!</span><span class="ua">Обурення: «це вже ні в які ворота». <i>Letzte</i> тут з великої літери.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
+    <span class="face back"><span class="what">Empörung</span><span class="reg">ugs.</span><span class="h4">Das ist ja wohl das Letzte!</span><span class="exl">Schon wieder kein Kaffee da? Das ist ja wohl das Letzte!</span><span class="ua" lang="uk">Обурення: «це вже ні в які ворота». <i>Letzte</i> тут з великої літери.</span><span class="hint">Tippen zum Zurückdrehen</span></span>
   </button></div>
 </div>
 
@@ -340,7 +344,7 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
 <p class="note"><b>Umlaut</b> bei vielen kurzen Adjektiven: lang → längsten, alt → ältesten, jung → jüngsten.</p>
 <p class="note"><b>Endung nach Artikel:</b> der längste, den längsten, dem längsten, des längsten, die längsten.</p>
 <p class="note"><b>Groß oder klein?</b> Steht das Nomen in der Nähe, schreibt man klein: Von allen Kollegen ist Jonas der pünktlichste. Ohne Nomen groß: Sie ist die Beste im Team.</p>
-<div class="ua">* — неправильні форми, їх треба просто запам'ятати. Після am закінчення завжди -sten. Після артикля — звичайна відміна прикметника за родом і відмінком.</div>
+<div class="ua" lang="uk">* — неправильні форми, їх треба просто запам'ятати. Після am закінчення завжди -sten. Після артикля — звичайна відміна прикметника за родом і відмінком.</div>
 
 <h3 style="margin:1.6rem 0 .3rem">Die fünf häufigsten Stolperstellen</h3>
 <div class="trap"><span class="wrong">der am langweiligsten Call</span><span class="right">der langweiligste Call</span></div>
@@ -354,7 +358,7 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
 <section class="panel" role="tabpanel" data-panel="ueben">
 <h2 id="training"><span class="no">04</span> Vier Vorgänge</h2>
 <p class="lead">Jeder Vorgang hat seinen eigenen Bestwert. Fang oben links an.</p>
-<div class="ua">Чотири завдання, від простого до складного. Останнє — про sein, де найчастіше виникають сумніви.</div>
+<div class="ua" lang="uk">Чотири завдання, від простого до складного. Останнє — про sein, де найчастіше виникають сумніви.</div>
 <div class="disc" id="disc"></div>
 <div class="arena" id="arena" aria-live="polite"></div>
 </section>
@@ -370,10 +374,14 @@ body{background-color:#7b5034;background-image:radial-gradient(ellipse 60% 40% a
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Threads</a>
     </div>
     <details class="ft-priv">
-      <summary>Конфіденційність</summary>
-      <div class="ft-priv-text">
+      <summary lang="uk">Умови та конфіденційність</summary>
+      <div class="ft-priv-text" lang="uk">
+        <p class="ft-h">Конфіденційність</p>
         <p>Ми збираємо лише анонімну статистику: яку тему відкрито, яке завдання почато й завершено, результат і тип пристрою (мобільний або комп'ютер). Щоб рахувати різних користувачів, браузер зберігає випадковий код, який ніяк не пов'язаний з вашою особою. Імен, email та IP-адрес ми не зберігаємо, рекламних cookies немає. Статистика зберігається в Google Таблиці. Код можна видалити, очистивши дані сайту в браузері.</p>
-        <p lang="de">Kurz auf Deutsch: Wir speichern nur anonyme Nutzungsdaten (Thema, Aufgabe, Ergebnis, Gerätetyp) und einen zufälligen Code ohne Bezug zu deiner Person. Keine Namen, keine E-Mail, keine IP-Adressen, keine Werbe-Cookies.</p>
+        <p>Сайт розміщено на GitHub Pages, а шрифти завантажуються з Google Fonts. Щоб показати сторінку, GitHub і Google можуть обробляти технічні дані, зокрема IP-адресу.</p>
+        <p class="ft-h">Умови використання</p>
+        <p>Тренажери безкоштовні для особистого навчання. Викладачі можуть використовувати їх на заняттях, якщо діляться посиланням на сайт. Копіювати, продавати чи видавати матеріали за свої не дозволено. Матеріали створено як допомогу в навчанні, без гарантії повноти. © 2026 Deutsch tut fantastisch.</p>
+        <p lang="de">Kurz auf Deutsch: Wir speichern nur anonyme Nutzungsdaten (Thema, Aufgabe, Ergebnis, Gerätetyp) und einen zufälligen Code ohne Bezug zu deiner Person. Die Seite liegt auf GitHub Pages, die Schriften kommen von Google Fonts; dabei können GitHub und Google technische Daten wie die IP-Adresse verarbeiten. Die Trainings sind kostenlos für das eigene Lernen. Lehrkräfte dürfen sie im Unterricht per Link nutzen. Kopieren, Weiterverkaufen oder als eigenes Material ausgeben ist nicht erlaubt.</p>
       </div>
     </details>
   </div>
@@ -570,6 +578,19 @@ function renderFinal(){
   const nd=document.getElementById('nextDisc');if(nd)nd.onclick=()=>start(cur+1,true);
 }
 start(0,false);
+</script>
+<script>
+document.querySelectorAll('.ft-priv').forEach(function(d){d.addEventListener('toggle',function(){
+  if(!d.open)return;
+  var t=d.querySelector('.ft-priv-text');
+  requestAnimationFrame(function(){
+    var r=t.getBoundingClientRect();
+    if(r.bottom>window.innerHeight){
+      var reduce=false;try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+      d.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    }
+  });
+});});
 </script>
 </body>
 </html>
