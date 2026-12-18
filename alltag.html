@@ -49,6 +49,9 @@ main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:0 1.1rem 3rem}
 .toggle{display:flex;justify-content:flex-end;margin:-1rem 0 1.2rem}
 .toggle button{font-family:"Libre Franklin",sans-serif;font-size:.9rem;font-weight:600;background:none;border:1.5px solid var(--ink);color:var(--ink);padding:.4rem .8rem;border-radius:2px;cursor:pointer}
 .toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.toggle button {
+  -webkit-tap-highlight-color: transparent;
+}
 .ua{display:none;font-family:"Libre Franklin",sans-serif;font-size:.95rem;color:var(--soft);border-left:3px solid var(--rule);padding:.2rem 0 .2rem .7rem;margin:.6rem 0}
 body.show-ua .ua{display:block}
 
@@ -192,6 +195,22 @@ main::after{content:"";position:absolute;left:46px;top:-10px;width:26px;height:1
   box-shadow:inset 0 0 0 1.5px rgba(59,42,31,.55),4px 4px 0 -1px #efe4cc,4px 4px 0 0 #c9b996,8px 8px 0 -1px #efe4cc,8px 8px 0 0 #c9b996,12px 12px 0 -1px #efe4cc,12px 12px 0 0 #c9b996,0 22px 30px -18px rgba(40,22,10,.6)}
 .arena::before{content:"";position:absolute;top:0;right:0;width:38px;height:38px;background:linear-gradient(225deg,var(--paper) 0 50%,#e2d2ae 50% 100%);box-shadow:-3px 3px 5px -2px rgba(40,22,10,.35);border-bottom-left-radius:3px}
 .arena .tally{margin-right:34px}
+
+/* 1. Remove mobile tap flash & default mouse/touch outline on all controls */
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* 2. Match keyboard focus outline to your ink/blue theme */
+button:focus-visible,
+a:focus-visible {
+  outline: 2.5px solid var(--blue);
+  outline-offset: 2px;
+}
 </style>
 <link rel="stylesheet" href="dtfh.css">
 </head>
