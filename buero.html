@@ -436,8 +436,7 @@ function showTab(k,scroll){
   if(!TABS.includes(k))k='regel';
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===k));
   document.querySelectorAll('.tabs [data-tab]').forEach(a=>a.setAttribute('aria-selected',a.dataset.tab===k));
-  if(scroll){const t=document.querySelector('.tabs');const y=t.getBoundingClientRect().top+window.scrollY-4;if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'});}
-}
+  if(scroll){const t=document.querySelector('.tabs');const y=t.getBoundingClientRect().top+window.scrollY-4;window.scrollTo({top:y,behavior:'instant'});}
 function hashTab(){try{return location.hash.slice(1)}catch(e){return ''}}
 window.addEventListener('hashchange',()=>showTab(hashTab(),true));
 document.addEventListener('click',e=>{const t=e.target.closest('[data-tab],[data-go]');if(!t)return;const k=t.dataset.tab||t.dataset.go;
