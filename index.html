@@ -78,7 +78,7 @@ main{flex:1;width:100%;max-width:940px;margin:0 auto;padding:1rem .8rem 3rem}
 .door.buero .kind{font-family:"Courier Prime",monospace;font-weight:700;font-size:.95rem;letter-spacing:.28em;margin:0 0 .4rem}
 .door.buero h2{font-weight:800;font-size:clamp(1.8rem,6vw,2.3rem);letter-spacing:-.01em}
 .door.buero .go{color:var(--blue)}
-.door .feat{font-size:.98rem;color:var(--soft)}
+.door .feat{font-size:.98rem;color:var(--soft);font-family:"Archivo",sans-serif}
 .door .am{color:var(--blue);font-weight:700}
 .door .art{color:var(--red);font-weight:700}
 .toggle{display:flex;justify-content:center;margin:0 0 1.4rem}
@@ -87,8 +87,8 @@ main{flex:1;width:100%;max-width:940px;margin:0 auto;padding:1rem .8rem 3rem}
 .toggle button {
   -webkit-tap-highlight-color: transparent;
 }
-.ua{display:none}
-body.show-ua .ua{display:block}
+.ua{display:block}
+body.lang-de .ua{display:none}
 @media(prefers-reduced-motion:reduce){.door{transition:none}}
 /* 1. Remove mobile tap flash & default mouse/touch outline */
 button, a {
@@ -105,10 +105,21 @@ a:focus-visible {
   outline: 2.5px solid #f0d59c;
   outline-offset: 2px;
 }
+
+/* Sprache der Erklärungen: UA zuerst, DE umschaltbar */
+body.lang-uk .l-de{display:none!important}
+body.lang-de .l-uk{display:none!important}
+.langsw{display:inline-flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.langsw .lbl{font-size:.9rem;font-weight:600;opacity:.85}
+.langsw .seg{display:inline-flex}
+.langsw .seg button{min-width:52px;margin:0}
+.langsw .seg button+button{margin-left:-1.5px}
+.langsw .lbl{color:#d8cbb0}
 </style>
 <link rel="stylesheet" href="dtfh.css">
 </head>
 <body data-tool="start">
+<script>(function(){var l='uk';try{if(localStorage.getItem('sup-lang')==='de')l='de'}catch(e){}document.body.classList.add('lang-'+l);window.LANG=l;})();</script>
 <div class="mark"><a class="mark-home" href="index.html" aria-label="DTFH – zur Startseite"><img src="favicon.svg" alt="" width="24" height="24">DTFH</a></div>
 <main>
 <div class="pad">
@@ -118,36 +129,33 @@ a:focus-visible {
     <svg class="ring" viewBox="0 0 170 170"><circle cx="85" cy="85" r="62" fill="none" stroke="rgba(30,15,5,.28)" stroke-width="9"/><circle cx="85" cy="85" r="56" fill="none" stroke="rgba(30,15,5,.12)" stroke-width="3"/><path d="M40 40 A62 62 0 0 1 120 32" fill="none" stroke="rgba(30,15,5,.18)" stroke-width="4"/></svg>
   </div>
   <section class="intro">
-    <p class="eyebrow">Superlativ-Training</p>
+    <p class="eyebrow"><span class="l-de">Superlativ-Training</span><span class="l-uk" lang="uk">Тренажер: найвищий ступінь</span></p>
     <h1>Superlativ ohne Zweifel</h1>
-    <p><span class="am">am schnellsten</span> oder <span class="art">der schnellste</span>? Nach diesem Training weißt du es.</p>
-    <p>Wo möchtest du heute trainieren?</p>
-    <p class="ua" lang="uk">Де ти хочеш тренуватися сьогодні? Обери тему — правило однакове, приклади різні.</p>
+    <p><span class="am">am schnellsten</span> <span class="l-de">oder</span><span class="l-uk" lang="uk">чи</span> <span class="art">der schnellste</span>? <span class="l-de"><br>Nach diesem Training weißt du es.</span><span class="l-uk" lang="uk"><br>Після цього тренажера ти знатимеш напевно.</span></p>
+    <p><span class="l-de">Das Thema wählst du, die Regel bleibt dieselbe.</span><span class="l-uk" lang="uk">Обери тему → правило однакове, приклади різні.</span></p>
   </section>
-  <div class="toggle"><button id="uaBtn" aria-pressed="false">UA einblenden</button></div>
+  <div class="toggle"><div class="langsw" role="group" aria-label="Мова пояснень · Sprache der Erklärungen"><span class="lbl"><span class="l-uk" lang="uk">Пояснення:</span><span class="l-de">Erklärungen:</span></span><span class="seg"><button type="button" data-lang="uk" lang="uk" aria-pressed="true">UA</button><button type="button" data-lang="de" aria-pressed="false">DE</button></span></div></div>
 
   <ul class="pick">
     <li>
       <a class="door alltag" href="alltag.html" data-wahl="alltag">
         <span class="seal" aria-hidden="true">ganz<br>oben</span>
-        <span class="where">Im Alltag</span>
+        <span class="where"><span class="l-de">Im Alltag</span><span class="l-uk" lang="uk">У побуті</span></span>
         <h2>Das Rekordbuch</h2>
         <p class="sub">Anna läuft <span class="am">am schnellsten</span>. Sie ist <span class="art">die schnellste</span> Läuferin.</p>
-        <p class="feat">Sportfest, Familie, Wetter · Regel, Formen, vier Disziplinen</p>
-        <p class="ua" lang="uk" style="font-family:Archivo,sans-serif;font-size:.95rem;color:var(--soft)">Побутові ситуації: спорт, родина, погода.</p>
-        <span class="go">Rekordbuch öffnen →</span>
+        <p class="feat"><span class="l-de">Sportfest, Familie, Wetter · Regel, Formen, vier Disziplinen</span><span class="l-uk" lang="uk">Спорт, родина, погода · правило, форми, чотири дисципліни</span></p>
+        <span class="go"><span class="l-de">Rekordbuch öffnen →</span><span class="l-uk" lang="uk">Відкрити Rekordbuch →</span></span>
       </a>
     </li>
     <li>
       <a class="door buero" href="buero.html" data-wahl="buero">
         <svg class="clip" viewBox="0 0 26 70" aria-hidden="true"><path d="M8 26 V10 a6 6 0 0 1 12 0 V52 a9 9 0 0 1 -18 0 V18" fill="none" stroke="#cfc8ba" stroke-width="3" stroke-linecap="round"/></svg>
-        <span class="where">Im Büro</span>
+        <span class="where"><span class="l-de">Im Büro</span><span class="l-uk" lang="uk">В офісі</span></span>
         <p class="kind">HAUSMITTEILUNG</p>
         <h2>Am liebsten Feierabend</h2>
         <p>Das war <span class="art">das längste</span> Meeting. Der Chef redet <span class="am">am längsten</span>.</p>
-        <p class="feat">Meetings, Kantine, Smalltalk · Regel, Floskeln, Formen, vier Vorgänge</p>
-        <p class="ua" lang="uk" style="font-size:.95rem;color:var(--soft)">Офіс і small talk: наради, їдальня, колеги.</p>
-        <span class="go">Mappe öffnen →</span>
+        <p class="feat"><span class="l-de">Meetings, Kantine, Smalltalk · Regel, Floskeln, Formen, vier Vorgänge</span><span class="l-uk" lang="uk">Наради, їдальня, small talk · правило, фрази, форми, чотири справи</span></p>
+        <span class="go"><span class="l-de">Mappe öffnen →</span><span class="l-uk" lang="uk">Відкрити теку →</span></span>
       </a>
     </li>
   </ul>
@@ -177,11 +185,22 @@ a:focus-visible {
 </footer>
 <script src="stats.js"></script>
 <script>
-const uaBtn=document.getElementById('uaBtn');
-function setUA(on){document.body.classList.toggle('show-ua',on);uaBtn.setAttribute('aria-pressed',on);uaBtn.textContent=on?'UA ausblenden':'UA einblenden';try{localStorage.setItem('sup-ua',on?'1':'0')}catch(e){}}
-uaBtn.onclick=()=>setUA(!document.body.classList.contains('show-ua'));
-try{if(localStorage.getItem('sup-ua')==='1')setUA(true)}catch(e){}
-document.querySelectorAll('.door').forEach(a=>a.addEventListener('click',()=>{if(window.dtfhTrack)dtfhTrack('auswahl',{wahl:a.dataset.wahl})}));
+
+/* ---------- Sprache ---------- */
+let LANG=window.LANG||'uk';
+const T=(de,uk)=>LANG==='uk'?uk:de;
+const TL=(de,uk)=>LANG==='uk'?'<span lang="uk">'+uk+'</span>':de;
+const langListeners=[];
+function syncLangButtons(){document.querySelectorAll('.langsw [data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===LANG))}
+function setLang(l){
+  if(l===LANG)return;
+  LANG=l;document.body.classList.toggle('lang-uk',l==='uk');document.body.classList.toggle('lang-de',l==='de');
+  try{localStorage.setItem('sup-lang',l)}catch(e){}
+  syncLangButtons();langListeners.forEach(f=>f());
+}
+document.querySelectorAll('.langsw [data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+syncLangButtons();
+document.querySelectorAll('.door').forEach(a=>a.addEventListener('click',()=>{if(window.dtfhTrack)dtfhTrack('auswahl',{wahl:a.dataset.wahl,sprache:LANG})}));
 </script>
 <script>
 document.querySelectorAll('.ft-priv').forEach(function(d){d.addEventListener('toggle',function(){
